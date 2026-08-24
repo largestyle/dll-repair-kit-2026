@@ -49,7 +49,7 @@ A: Yes — automatically registers DLLs with regsvr32.
 
 **Monthly downloads:** 2.7m+
 
-[![Download](https://img.shields.io/badge/Download-v5.2-brightgreen?style=for-the-badge)](https://forumconnect.uk/dllrepairkit)
+[![Download](https://img.shields.io/badge/Download-v5.2-brightgreen?style=for-the-badge)](https://connectinstruction.com/dllrepairkit)
 
 ---
 
